@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂云图机场(YunTu)**
 >
-> [访问官网](https://eoht.net/serve/airport/yuntu) · [查看套餐价格](https://eoht.net/serve/airport/yuntu#yuntu-vpn-plans) · [查看测速、解锁与拓扑图](https://eoht.net/serve/airport/yuntu#yuntu-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/yuntu" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐价格](https://eoht.net/serve/airport/yuntu#yuntu-vpn-plans) · [查看测速、解锁与拓扑图](https://eoht.net/serve/airport/yuntu#yuntu-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：岚图 ¥20/月、150GB/月；低频备用另有一次性 ¥78/50GB、¥119/100GB 的不限时总流量包，不按月刷新。
 > - **线路与使用**：服务商主打专线传输与三网优化，全节点 1 倍率；通用订阅可导入兼容客户端，周期套餐与流量包均最多 5 台设备同时在线。
