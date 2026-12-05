@@ -1,6 +1,6 @@
 <a id="yuntu-vpn-review"></a>
 
-# 云图机场(YunTu)VPN官网入口｜套餐价格与测速图
+# 云图机场（YunTu）VPN评测：官网入口、月付套餐与不限时流量包
 
 ![云图机场(YunTu)](https://i.eoht.net/airport/yuntu_logo.webp)
 
@@ -11,7 +11,7 @@
 >
 > <a href="https://eoht.net/serve/airport/yuntu" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐价格](https://eoht.net/serve/airport/yuntu#yuntu-vpn-plans) · [查看测速、解锁与拓扑图](https://eoht.net/serve/airport/yuntu#yuntu-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：岚图 ¥20/月、150GB/月；低频备用另有一次性 ¥78/50GB、¥119/100GB 的不限时总流量包，不按月刷新。
+> - **入门方案**：岚图月付 ¥20 或年付 ¥240，每月均为 150GB。另有一次性 ¥78/50GB、¥119/100GB 的不限时流量包，不按月刷新。
 > - **线路与使用**：服务商主打专线传输与三网优化，全节点 1 倍率；通用订阅可导入兼容客户端，周期套餐与流量包均最多 5 台设备同时在线。
 > - **售后与限制**：套餐说明标注**售出后不提供退款**，工单承诺 24 小时内回复；禁止公开或分享订阅链接、BT/P2P 下载。
 >
@@ -36,7 +36,7 @@
 
 - **流媒体与 AI**：服务商称支持 ChatGPT、Netflix、TikTok 等服务及原生 IP 节点，具体可用地区与平台以节点标注和测试结果为准。
 - **流量倍率**：全节点统一 **1 倍率**，按实际使用流量计费。
-- **通用订阅**：支持导入兼容的第三方客户端，使用前需匹配订阅格式与节点协议。
+- **通用订阅**：拿到订阅地址后，可[按设备查看客户端下载与导入教程](https://eoht.net/serve/antiwall/summary)，选择与订阅格式、节点协议兼容的软件。
 - **设备限制**：套餐标注最多 **5 台设备同时在线**，周期套餐与不限时流量包均有此限制。
 - **售后与退款**：服务商承诺工单 **24 小时内回复**；套餐说明标注为虚拟商品，**售出后不提供退款服务**。
 - **使用限制**：禁止公开或分享订阅链接，禁止 BT、磁力链等 P2P 下载；套餐说明标注违规会封禁账号。
@@ -143,6 +143,6 @@ Singapore 06 和 Taiwan 06 的 UDP 为 Unknown，仍保留各自的下载结果�
 
 套餐说明标注最多 5 台设备同时在线，售出后不提供退款服务。服务商承诺工单 24 小时内回复；使用时也需遵守不公开或分享订阅链接、不进行 BT/P2P 下载的规则。
 
-继续比较可查看[机场卡片汇总](https://github.com/vpnshow/airport-cards)、[机场优惠码汇总](https://github.com/vpnshow/airport-coupons)与[线路选择指南](https://eoht.net/serve/routes/selection)。客户端安装与导入方式可参考[客户端教程汇总](https://eoht.net/serve/antiwall/summary)，使用前需匹配服务方提供的订阅格式。
+继续比较可查看[机场卡片汇总](https://github.com/vpnshow/airport-cards)、[机场优惠码汇总](https://github.com/vpnshow/airport-coupons)与[线路选择指南](https://eoht.net/serve/routes/selection)。
 
 [查看云图机场套餐](https://eoht.net/serve/airport/yuntu)
